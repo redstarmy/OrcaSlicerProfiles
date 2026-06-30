@@ -1,0 +1,36 @@
+{
+	"compatible_printers": [
+		"Bambu Lab P2S 0.4 nozzle"
+	],
+	"default_filament_colour": [
+		"#0F6638"
+	],
+	"enable_pressure_advance": [
+		"1"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_flow_ratio": [
+		"0.985"
+	],
+	"filament_max_volumetric_speed": [
+		"26"
+	],
+	"filament_retract_when_changing_layer": [
+		"0"
+	],
+	"filament_settings_id": [
+		"Jayo PLA Matte"
+	],
+	"filament_wipe": [
+		"0"
+	],
+	"from": "User",
+	"inherits": "Generic PLA Matte @System",
+	"name": "Jayo PLA Matte",
+	"pressure_advance": [
+		"0.03"
+	],
+	"version": "2.4.0.2"
+}

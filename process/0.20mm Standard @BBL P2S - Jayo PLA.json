@@ -1,0 +1,21 @@
+{
+	"default_acceleration": "6000",
+	"from": "User",
+	"gap_infill_speed": "200",
+	"inherits": "0.20mm Standard @BBL P2S",
+	"inner_wall_acceleration": "6000",
+	"inner_wall_speed": "200",
+	"internal_solid_infill_speed": "200",
+	"name": "0.20mm Standard @BBL P2S - Jayo PLA",
+	"print_extruder_id": [
+		"1",
+		"1"
+	],
+	"print_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow"
+	],
+	"print_settings_id": "0.20mm Standard @BBL P2S - Jayo PLA",
+	"sparse_infill_speed": "200",
+	"version": "2.1.0.16"
+}
